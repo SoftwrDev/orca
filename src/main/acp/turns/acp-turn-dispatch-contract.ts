@@ -37,6 +37,7 @@ export type AcpTurnSend = {
 export type AcpSteerMode = 'mail' | 'steer' | 'cancel' | 'wait'
 
 export type AcpStructuredTurnsDeps = {
+  promptContext?: ContentBlock
   connection: Pick<
     AcpStructuredConnection,
     'prompt' | 'cancel' | 'requestExtension' | 'steerSession'

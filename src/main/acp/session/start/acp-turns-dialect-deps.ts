@@ -18,6 +18,7 @@ export function acpTurnsDialectDeps(
   | 'dialect'
   | 'steering'
   | 'steeringUnconfirmed'
+  | 'promptContext'
   | 'compactCommand'
   | 'compactSession'
   | 'onPromptsDone'
@@ -29,6 +30,7 @@ export function acpTurnsDialectDeps(
     dialect: spec.dialect,
     steering: steering && { sessionId, protocol: steering },
     steeringUnconfirmed: spec.dialect.sessionSteering && 'probe' in spec.dialect.sessionSteering,
+    promptContext: launch.promptContext,
     compactCommand: spec.dialect.compactCommand,
     onPromptsDone: () => {
       if (child.lane) {

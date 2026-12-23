@@ -24,6 +24,7 @@ export const BOT_AGENTS = [
   'kilo',
   'mimo-code',
   'minimax-code',
+  'mistral-vibe',
   'gemini',
   'droid',
   'qwen-code',
